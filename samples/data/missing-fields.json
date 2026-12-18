@@ -1,0 +1,9 @@
+{
+  "schema": "motor-design-calc/efficiency-map/v1",
+  "tool": "motor-design-calc",
+  "version": "1.0.0",
+  "command": "loss-efficiency",
+  "speed_rpm": [1000, 3000],
+  "torque_nm": [0, 25],
+  "note": "缺字段降级样例：schema 匹配，但缺少效率网格与部分元数据"
+}

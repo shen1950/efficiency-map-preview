@@ -1,0 +1,8 @@
+{
+  "schema": "motor-design-calc/efficiency-map/v1",
+  "disclaimer": "<script>alert('xss')</script> 截断的畸形 JSON",
+  "speed_rpm": [1000, 3000],
+  "torque_nm": [0, 25, 50],
+  "efficiency_pct": [
+    [null, 89.49, 88.93],
+    [null, 90.82, 92.83

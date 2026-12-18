@@ -1,0 +1,15 @@
+{
+  "name": "bldc-drive-config",
+  "version": "1.2.3",
+  "motor": {
+    "poles": 8,
+    "rated_speed_rpm": 3000,
+    "rated_torque_nm": 25
+  },
+  "controller": {
+    "dc_bus_v": 400,
+    "pwm_khz": 20,
+    "control": "FOC-MTPA"
+  },
+  "notes": "<img src=x onerror=alert(1)> 普通 JSON，不是效率分布图"
+}

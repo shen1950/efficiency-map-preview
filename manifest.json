@@ -1,0 +1,62 @@
+{
+  "$schema": "@dp-bohrium/widget-sdk/schemas/widget-plugin-manifest.schema.json",
+  "name": "efficiency-map-preview",
+  "version": "0.1.0",
+  "displayName": "电机效率分布热力图预览",
+  "description": "把 motor-design-calc 的 loss-efficiency 效率 map JSON（schema: motor-design-calc/efficiency-map/v1）渲染为中文可视化：转速-转矩效率热力图、悬停/点击查看格子数值与损耗明细、效率表、参数与假设摘要、警告和免责声明。对非本 schema、缺字段、畸形或空 JSON 友好降级。",
+  "entry": "src/widget.ts",
+  "activationEvents": [
+    "workspace-file-opened"
+  ],
+  "capabilities": {
+    "files": {
+      "metadata": true,
+      "read": true
+    }
+  },
+  "contributes": {
+    "widget": {
+      "type": "file-preview",
+      "extensions": [
+        "json"
+      ]
+    }
+  },
+  "samples": [
+    {
+      "id": "default",
+      "title": "IPM 效率分布（真实样例 3×4）",
+      "request": "samples/default.json"
+    },
+    {
+      "id": "partial-unreachable",
+      "title": "部分不可达与零转矩 null（3×5）",
+      "request": "samples/partial-unreachable.json"
+    },
+    {
+      "id": "no-limits",
+      "title": "未施加电压/电流极限（结果偏乐观）",
+      "request": "samples/no-limits.json"
+    },
+    {
+      "id": "missing-fields",
+      "title": "缺字段降级（缺少效率网格）",
+      "request": "samples/missing-fields.json"
+    },
+    {
+      "id": "malformed",
+      "title": "畸形/截断 JSON 降级",
+      "request": "samples/malformed.json"
+    },
+    {
+      "id": "other-json",
+      "title": "非效率 map 普通 JSON 降级",
+      "request": "samples/other-json.json"
+    },
+    {
+      "id": "empty",
+      "title": "空文件降级",
+      "request": "samples/empty.json"
+    }
+  ]
+}
